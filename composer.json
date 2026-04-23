@@ -1,0 +1,50 @@
+{
+    "name": "magexon/socketlabs-php",
+    "type": "library",
+    "description": "SocketLabs Email Delivery PHP Client Library",
+    "keywords": [
+        "socketlabs",
+        "email",
+        "deliverability",
+        "transactional-email",
+        "smtp"
+    ],
+    "homepage": "https://github.com/magexon/socketlabs-php",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "SocketLabs",
+            "email": "support@socketlabs.com",
+            "homepage": "https://www.socketlabs.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/magexon/socketlabs-php/issues",
+        "source": "https://github.com/magexon/socketlabs-php"
+    },
+    "require": {
+        "php": "^7.4 || ^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Socketlabs\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Socketlabs\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "7.4"
+        },
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
